@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-11-19T20:13:43.406Z",
+  "_generatedAt": "2026-12-04T07:05:13.632Z",
   "_source": "https://publish.smartsheet.com/0aa798e369234fa98e823ae6bb8cf3c3",
   "weeks": [
     {
@@ -4084,30 +4084,6 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Employee Experience",
-              "audience": "Council Members",
-              "location": "S3.125",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Professional Development & Education Council",
-              "audience": "Council Members",
-              "location": "S9.130",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Safety & Quality Council",
-              "audience": "Council Members",
-              "location": "S6.125",
-              "virtual": true
-            },
-            {
               "startTime": "0750",
               "endTime": "0835",
               "title": "Technical Staff Meeting: CT",
@@ -4173,30 +4149,6 @@
               "title": "Safety",
               "audience": "Department-Wide",
               "location": "G1.034",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Access",
-              "audience": "Council Members",
-              "location": "S3.125",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: PFE Council",
-              "audience": "Council Members",
-              "location": "S7.125",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Practice & Policy",
-              "audience": "Council Members",
-              "location": "S10.130",
               "virtual": true
             }
           ]
@@ -4474,30 +4426,6 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Employee Experience",
-              "audience": "Council Members",
-              "location": "D2.27",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Professional Development & Education Council",
-              "audience": "Council Members",
-              "location": "D2.22",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Safety & Quality Council",
-              "audience": "Council Members",
-              "location": "D2.28",
-              "virtual": true
-            },
-            {
               "startTime": "0750",
               "endTime": "0835",
               "title": "Technical Staff Meeting: CT",
@@ -4581,30 +4509,6 @@
               "title": "Grand Rounds: Dr. Ethan Smith",
               "audience": "Department-Wide",
               "location": "G1.034",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Access",
-              "audience": "Council Members",
-              "location": "D2.28",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: PFE Council",
-              "audience": "Council Members",
-              "location": "D2.27",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Practice & Policy",
-              "audience": "Council Member",
-              "location": "D2.20",
               "virtual": true
             }
           ]
@@ -4698,6 +4602,54 @@
               "audience": "Department-Wide",
               "location": "",
               "virtual": false
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Employee Experience",
+              "audience": "Council Members",
+              "location": "D2.23-24",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Professional Development & Education Council",
+              "audience": "Council Members",
+              "location": "D2.20",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Safety & Quality Council",
+              "audience": "Council Members",
+              "location": "D2.28",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Access",
+              "audience": "Council Members",
+              "location": "BM.484",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: PFE Council",
+              "audience": "Council Members",
+              "location": "D2.25",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Practice & Policy",
+              "audience": "Council Members",
+              "location": "BL1.442",
+              "virtual": true
             }
           ]
         },
@@ -4832,30 +4784,6 @@
               "location": "G1.034",
               "virtual": true,
               "comments": "Radiation risk and safety (with Sam Brady)"
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Employee Experience",
-              "audience": "Council Members",
-              "location": "D2.27",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Professional Development & Education Council",
-              "audience": "Council Members",
-              "location": "D2.22",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Safety & Quality Council",
-              "audience": "Council Members",
-              "location": "D2.28",
-              "virtual": true
             }
           ]
         },
@@ -4948,30 +4876,6 @@
               "audience": "Department-Wide",
               "location": "G1.034",
               "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Access",
-              "audience": "Council Members",
-              "location": "D2.28",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: PFE Council",
-              "audience": "Council Members",
-              "location": "D2.27",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Practice & Policy",
-              "audience": "Council Members",
-              "location": "D2.20",
-              "virtual": true
             }
           ]
         },
@@ -5046,6 +4950,54 @@
               "audience": "Department-Wide",
               "location": "",
               "virtual": false
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Employee Experience",
+              "audience": "Council Members",
+              "location": "D2.23-24",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Professional Development & Education Council",
+              "audience": "Council Members",
+              "location": "D2.20",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Safety & Quality Council",
+              "audience": "Council Members",
+              "location": "D2.28",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Access",
+              "audience": "Council Members",
+              "location": "BM.484",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: PFE Council",
+              "audience": "Council Members",
+              "location": "D2.25",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Practice & Policy",
+              "audience": "Council Members",
+              "location": "BL1.442",
+              "virtual": true
             }
           ]
         },
@@ -5270,7 +5222,7 @@
               "endTime": "0745",
               "title": "Professional Governance: Employee Experience",
               "audience": "Council Members",
-              "location": "D2.27",
+              "location": "D2.23-24",
               "virtual": true
             },
             {
@@ -5278,7 +5230,7 @@
               "endTime": "0745",
               "title": "Professional Governance: Professional Development & Education Council",
               "audience": "Council Members",
-              "location": "D2.22",
+              "location": "D2.20",
               "virtual": true
             },
             {
@@ -5287,6 +5239,30 @@
               "title": "Professional Governance: Safety & Quality Council",
               "audience": "Council Members",
               "location": "D2.28",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Access",
+              "audience": "Council Members",
+              "location": "BM.484",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: PFE Council",
+              "audience": "Council Members",
+              "location": "D2.25",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Practice & Policy",
+              "audience": "Council Members",
+              "location": "BL1.442",
               "virtual": true
             }
           ]
@@ -5347,30 +5323,6 @@
               "title": "Grand Rounds: Dr. Adam Prasanphanich",
               "audience": "Department-Wide",
               "location": "G1.034",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Access",
-              "audience": "Council Members",
-              "location": "D2.28",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: PFE Council",
-              "audience": "Council Members",
-              "location": "D2.27",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Practice & Policy",
-              "audience": "Council Members",
-              "location": "D2.20",
               "virtual": true
             }
           ]
@@ -5552,7 +5504,7 @@
               "endTime": "0835",
               "title": "Professional Governance: Leadership Council",
               "audience": "Council Leaders",
-              "location": "G1.034",
+              "location": "Kasota",
               "virtual": true
             }
           ]
@@ -5670,6 +5622,30 @@
               "audience": "Council Members",
               "location": "D2.28",
               "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Access",
+              "audience": "Council Members",
+              "location": "S3.100",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: PFE Council",
+              "audience": "Council Members",
+              "location": "BM.484",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Practice & Policy",
+              "audience": "Council Members",
+              "location": "BL1.442",
+              "virtual": true
             }
           ]
         },
@@ -5721,30 +5697,6 @@
               "title": "Grand Rounds: Dr. Lili He",
               "audience": "Department-Wide",
               "location": "G1.034",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Access",
-              "audience": "Council Members",
-              "location": "D2.28",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: PFE Council",
-              "audience": "Council Members",
-              "location": "D2.27",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Practice & Policy",
-              "audience": "Council Members",
-              "location": "D2.20",
               "virtual": true
             }
           ]
@@ -5816,7 +5768,7 @@
             {
               "startTime": "0700",
               "endTime": "0745",
-              "title": "Wellness",
+              "title": "Professional Governance Departmental Presentation",
               "audience": "Department-Wide",
               "location": "G1.034",
               "virtual": true
@@ -6027,6 +5979,30 @@
               "title": "Professional Governance: Safety & Quality Council",
               "audience": "Council Members",
               "location": "D2.28",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Access",
+              "audience": "Council Members",
+              "location": "S3.100",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: PFE Council",
+              "audience": "Council Members",
+              "location": "BM.484",
+              "virtual": true
+            },
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Professional Governance: Practice & Policy",
+              "audience": "Council Members",
+              "location": "BL1.442",
               "virtual": true
             }
           ]
