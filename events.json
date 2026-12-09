@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-04T07:05:13.632Z",
+  "_generatedAt": "2026-12-09T02:20:47.394Z",
   "_source": "https://publish.smartsheet.com/0aa798e369234fa98e823ae6bb8cf3c3",
   "weeks": [
     {
@@ -3730,14 +3730,6 @@
             {
               "startTime": "0700",
               "endTime": "0745",
-              "title": "Operations Town Hall",
-              "audience": "Department-Wide",
-              "location": "G1.034",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
               "title": "Professional Governance: Access",
               "audience": "Council Members",
               "location": "S3.125",
@@ -3843,6 +3835,14 @@
           "type": "department",
           "title": "Department",
           "events": [
+            {
+              "startTime": "0700",
+              "endTime": "0745",
+              "title": "Operations Town Hall",
+              "audience": "Department-Wide",
+              "location": "G1.034",
+              "virtual": true
+            },
             {
               "startTime": "0700",
               "endTime": "0745",
