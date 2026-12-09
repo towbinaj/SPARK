@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-09T02:20:47.394Z",
+  "_generatedAt": "2026-12-09T16:07:44.304Z",
   "_source": "https://publish.smartsheet.com/0aa798e369234fa98e823ae6bb8cf3c3",
   "weeks": [
     {
@@ -3844,11 +3844,11 @@
               "virtual": true
             },
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Professional Governance: Leadership Council",
               "audience": "Council Leaders",
-              "location": "G1.034",
+              "location": "Kasota",
               "virtual": true
             }
           ]
@@ -3864,15 +3864,6 @@
               "audience": "Faculty",
               "location": "G1.034",
               "virtual": false
-            },
-            {
-              "startTime": "0750",
-              "endTime": "0835",
-              "title": "RLS",
-              "audience": "Faculty",
-              "location": "BM.484",
-              "virtual": false,
-              "comments": "Contact Laura Dickman for Sign-Up"
             }
           ]
         }
