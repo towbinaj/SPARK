@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-09T16:07:44.304Z",
+  "_generatedAt": "2026-12-10T23:51:00.619Z",
   "_source": "https://publish.smartsheet.com/0aa798e369234fa98e823ae6bb8cf3c3",
   "weeks": [
     {
@@ -3879,10 +3879,10 @@
             {
               "startTime": "0700",
               "endTime": "0745",
-              "title": "Wellness",
+              "title": "SPARK – Focus Time",
               "audience": "Department-Wide",
-              "location": "G1.034",
-              "virtual": true
+              "location": "",
+              "virtual": false
             }
           ]
         },
@@ -4137,7 +4137,7 @@
             {
               "startTime": "0700",
               "endTime": "0745",
-              "title": "Safety",
+              "title": "Radiology Quarterly Safety & Quality Review",
               "audience": "Department-Wide",
               "location": "G1.034",
               "virtual": true
