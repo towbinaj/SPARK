@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-10T23:51:00.619Z",
+  "_generatedAt": "2026-12-17T19:36:09.687Z",
   "_source": "https://publish.smartsheet.com/0aa798e369234fa98e823ae6bb8cf3c3",
   "weeks": [
     {
@@ -4061,8 +4061,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "PFE",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -4075,48 +4075,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Rad/Fluoro & US",
               "audience": "Faculty",
               "location": "G1.034",
@@ -4135,8 +4135,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Radiology Quarterly Safety & Quality Review",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -4149,48 +4149,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Trunk",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4198,8 +4198,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Fetal",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4207,8 +4207,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Cardiac",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4216,8 +4216,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: IR",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4236,8 +4236,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Grand Rounds: Dr. Arthur Meyers - Rapid MRI for MSK Infection",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -4251,48 +4251,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: MSK",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4300,8 +4300,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Neuro",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4309,8 +4309,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Nuc Med",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4329,8 +4329,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Town Hall: Radiologist In Chief",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -4343,48 +4343,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Rad/Fluoro & US",
               "audience": "Faculty",
               "location": "G1.034",
@@ -4403,8 +4403,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Business:",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -4417,48 +4417,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Fetal",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4466,8 +4466,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Cardiac",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4475,8 +4475,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: IR",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4495,8 +4495,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Grand Rounds: Dr. Ethan Smith",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -4509,48 +4509,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: MSK",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4558,8 +4558,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Neuro",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4567,8 +4567,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Nuc Med",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4668,8 +4668,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Wellness",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -4690,48 +4690,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Fetal",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4739,8 +4739,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Cardiac",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4748,8 +4748,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: IR",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4768,8 +4768,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Grand Rounds: Dr. Paul Guillerman",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -4783,48 +4783,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: MSK",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4832,8 +4832,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Neuro",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4841,8 +4841,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Nuc Med",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -4861,8 +4861,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Operations Town Hall",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -4875,48 +4875,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Rad/Fluoro & US",
               "audience": "Faculty",
               "location": "G1.034",
@@ -4997,8 +4997,8 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Fetal",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5006,8 +5006,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Cardiac",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5015,8 +5015,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: IR",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5035,8 +5035,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Grand Rounds: Dr. Beth Kline-Fath",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -5049,48 +5049,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: MSK",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5098,8 +5098,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Neuro",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5107,8 +5107,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Nuc Med",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5127,8 +5127,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Research",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -5141,48 +5141,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Rad/Fluoro & US",
               "audience": "Faculty",
               "location": "G1.034",
@@ -5263,16 +5263,16 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Trunk",
               "audience": "Faculty",
               "location": "G1.034",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Fetal",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5280,8 +5280,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Cardiac",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5289,8 +5289,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: IR",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5309,8 +5309,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Grand Rounds: Dr. Adam Prasanphanich",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -5323,48 +5323,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: MSK",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5372,8 +5372,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Neuro",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5381,8 +5381,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Nuc Med",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5401,8 +5401,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Safety",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -5423,48 +5423,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Rad/Fluoro & US",
               "audience": "Faculty",
               "location": "G1.034",
@@ -5483,16 +5483,16 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Radiologist In Chief: Town Hall",
               "audience": "Department-Wide",
               "location": "G1.034",
               "virtual": true
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Governance: Leadership Council",
               "audience": "Council Leaders",
               "location": "Kasota",
@@ -5505,48 +5505,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Fetal",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5554,8 +5554,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Cardiac",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5563,8 +5563,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: IR",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5645,8 +5645,8 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: MSK",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5654,8 +5654,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Neuro",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5663,8 +5663,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Nuc Med",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5683,8 +5683,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Grand Rounds: Dr. Lili He",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -5697,48 +5697,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Rad/Fluoro & US",
               "audience": "Faculty",
               "location": "G1.034",
@@ -5757,8 +5757,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Professional Governance Departmental Presentation",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -5771,48 +5771,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Fetal",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5820,8 +5820,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Cardiac",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5829,8 +5829,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: IR",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5849,8 +5849,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Grand Rounds: Dr. Susan Sharp",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -5863,48 +5863,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: MSK",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5912,8 +5912,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Neuro",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5921,8 +5921,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Nuc Med",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -5942,7 +5942,7 @@
           "events": [
             {
               "startTime": "0700",
-              "endTime": "0745",
+              "endTime": "0835",
               "title": "SPARK – Focus Time",
               "audience": "Department-Wide",
               "location": "",
@@ -6022,35 +6022,11 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Operations Town Hall",
               "audience": "Department-Wide",
               "location": "G1.034",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Access",
-              "audience": "Council Members",
-              "location": "D2.28",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: PFE Council",
-              "audience": "Council Members",
-              "location": "D2.27",
-              "virtual": true
-            },
-            {
-              "startTime": "0700",
-              "endTime": "0745",
-              "title": "Professional Governance: Practice & Policy",
-              "audience": "Council Members",
-              "location": "D2.20",
               "virtual": true
             }
           ]
@@ -6060,48 +6036,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Fetal",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -6109,8 +6085,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Cardiac",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -6118,8 +6094,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: IR",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -6138,8 +6114,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Grand Rounds: Dr. Elysa Widjaja",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -6160,48 +6136,48 @@
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: MSK",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -6209,8 +6185,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Neuro",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -6218,8 +6194,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Nuc Med",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -6238,8 +6214,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Research",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -6260,48 +6236,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Rad/Fluoro & US",
               "audience": "Faculty",
               "location": "G1.034",
@@ -6319,8 +6295,8 @@
           "title": "Department",
           "events": [
             {
-              "startTime": "0700",
-              "endTime": "0745",
+              "startTime": "0750",
+              "endTime": "0835",
               "title": "Wellness",
               "audience": "Department-Wide",
               "location": "G1.034",
@@ -6333,48 +6309,48 @@
           "title": "Division",
           "events": [
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: CT",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: MR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: US",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: NM",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Technical Staff Meeting: IR",
               "audience": "Technologist",
               "location": "Manager Discretion",
               "virtual": false
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Fetal",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -6382,8 +6358,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: Cardiac",
               "audience": "Faculty",
               "location": "Reading Room Pod",
@@ -6391,8 +6367,8 @@
               "comments": "Led by division leaders"
             },
             {
-              "startTime": "0750",
-              "endTime": "0835",
+              "startTime": "0700",
+              "endTime": "0745",
               "title": "Professional Division Meeting: IR",
               "audience": "Faculty",
               "location": "Reading Room Pod",
